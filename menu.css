@@ -6,6 +6,13 @@ body {
     background: linear-gradient(red, black);
 }
 
+.centered-img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
 #dragon {
     background-image: url(https://tse1.mm.bing.net/th/id/OIP.7g6qskdB_O3pgiOrGMPOxwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
     font-size: 40px;
